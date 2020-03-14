@@ -1,0 +1,1 @@
+[![](https://jitpack.io/v/1dawidk/SCM.svg)](https://jitpack.io/#1dawidk/SCM)
